@@ -1,0 +1,61 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "21POS - Gestion de point de vente",
+      "description": "Application mobile et web pour la gestion des ventes et du stock.",
+      "techStack": [
+        "React",
+        "Node.js",
+        "MySQL"
+      ],
+      "githubUrl": "https://github.com/rania81725/21pos",
+      "liveUrl": "https://21pos.tn",
+      "status": "online"
+    },
+    {
+      "id": "2",
+      "title": "Portfolio 3D Architecture",
+      "description": "Visualisation 3D de façades et d'intérieurs pour clients immobiliers.",
+      "techStack": [
+        "React",
+        "Three.js"
+      ],
+      "githubUrl": "https://github.com/rania81725/archi-3d",
+      "liveUrl": null,
+      "status": "in-progress"
+    },
+    {
+      "id": "b206",
+      "idProduct": "2",
+      "quantite": 22
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@21c-digital.com",
+      "password": "admin123",
+      "name": "Admin 21C",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@21c-digital.com",
+      "password": "user123",
+      "name": "User 21C",
+      "role": "user"
+    }
+  ],
+  "formSubmissions": [
+    {
+      "id": "93f5",
+      "nom": "raniabenahmed",
+      "email": "benahmedrania81@gmail.com",
+      "message": "sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+      "priorité": "haute",
+      "createdAt": "2025-12-16T08:39:05.878Z",
+      "status": "done"
+    }
+  ]
+}
